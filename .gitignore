@@ -1,0 +1,34 @@
+# Public release repository allowlist: ignore every root entry by default.
+/*
+
+# Allow only public-facing documentation and release files.
+!/.gitignore
+!/README.md
+!/LICENSE
+!/docs/
+!/docs/**
+!/releases/
+
+# Release directory may contain APK artifacts only; keep other files ignored.
+/releases/*
+!/releases/*.apk
+
+# Explicitly document sensitive and source/build paths (also covered by the deny-all rule).
+/.gradle/
+/.idea/
+/.kotlin/
+/build/
+/app/
+/gradle/
+/gradlew
+/gradlew.*
+/settings.gradle
+/settings.gradle.*
+/build.gradle
+/build.gradle.*
+/local.properties
+/**/*.jks
+/**/*.keystore
+/**/*.pem
+/**/*.p12
+/**/*.key
