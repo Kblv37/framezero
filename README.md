@@ -29,10 +29,26 @@ The panel has seven navigation tabs:
 
 **Diagnostics** is the built-in start page. It reports browser and viewport details, network addresses, and quick links.
 
+## Latest release: v1.0.2
+
+Download [Framezero-v1.0.2.apk](https://github.com/Kblv37/framezero/releases/download/v1.0.2/Framezero-v1.0.2.apk).
+
+SHA-256: `4aa14ba556f1861af468911121347842d5024cb03fbb2ab6e4b3f07733547b12`
+
+Release highlights:
+
+- Fixed link opening and search engine redirects in AdBlocker Strict mode.
+- Added a compact `‹` return-to-opener button for tabs opened from another tab; regular Back and Forward stay within the current tab's history.
+- Improved in-app updates: the package installer launches after download, and matching downloaded APKs offer **Install**, with unknown-app install permission handling.
+- Improved the Home URL/search bar: taps place the cursor at the end, and the bordered `×` clear and `→` Go buttons are cleanly separated.
+- Polished bookmarks: moved actions to long-press, added **Copy link** and **Open in Temp tab**, and aligned bookmark URLs.
+- Replaced the Temp tab glasses emoji with a minimal vector icon and added distinct tinted styling.
+- Reworked DevTools → Console with a full-height scrollable log, styled Clear/Copy controls that respect the active filter, and a separate bottom input and Run button.
+
 ## Install
 
 1. Open the [Framezero GitHub Releases page](https://github.com/Kblv37/framezero/releases).
-2. Download the latest `Framezero` APK attached to the release.
+2. Download [`Framezero-v1.0.2.apk`](https://github.com/Kblv37/framezero/releases/download/v1.0.2/Framezero-v1.0.2.apk), or choose a different release from the Releases page.
 3. Open the downloaded APK on your Android device. If prompted, allow your file manager or browser to install apps from this source.
 4. Confirm installation, then launch **Framezero**.
 
