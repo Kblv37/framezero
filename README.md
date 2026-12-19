@@ -33,7 +33,7 @@ The panel has seven navigation tabs:
 
 Download [Framezero-v1.0.2.apk](https://github.com/Kblv37/framezero/releases/download/v1.0.2/Framezero-v1.0.2.apk).
 
-SHA-256: `4aa14ba556f1861af468911121347842d5024cb03fbb2ab6e4b3f07733547b12`
+SHA-256: `b3e43ff5f54ba8cef646f8016a899438c7827f08837c699145474d04c239f99e`
 
 Release highlights:
 
